@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Settlement Obligations and the Weekday Effect: Evidence from India's T+1 Transition and Peak Margin Phases (Replication package)"
+type: software
+authors:
+  - family-names: Qulsum
+    given-names: Shireen
+    affiliation: "XIM University, Bhubaneswar"
+date-released: 2026-12-08
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/<github-username>/<repo-name>"
+keywords:
+  - settlement obligations
+  - T+1 settlement
+  - peak margin
+  - day-of-the-week effect
+  - structural breaks
+  - NSE
+  - India

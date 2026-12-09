@@ -1,0 +1,38 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                     dy   R-squared:                       0.009
+Model:                            OLS   Adj. R-squared:                  0.001
+Method:                 Least Squares   F-statistic:                     1117.
+Date:                Tue, 08 Dec 2026   Prob (F-statistic):               0.00
+Time:                        19:15:15   Log-Likelihood:                -1192.8
+No. Observations:                1557   AIC:                             2412.
+Df Residuals:                    1544   BIC:                             2481.
+Df Model:                          12                                         
+Covariance Type:                  HAC                                         
+================================================================================
+                   coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const            0.0027      0.008      0.359      0.720      -0.012       0.018
+Mon             -0.0026      0.029     -0.088      0.930      -0.060       0.055
+Tue             -0.0193      0.032     -0.596      0.551      -0.083       0.044
+Wed             -0.0801      0.032     -2.488      0.013      -0.143      -0.017
+Thu             -0.0569      0.032     -1.805      0.071      -0.119       0.005
+post_holiday     0.0300      0.053      0.565      0.572      -0.074       0.134
+month_end       -0.0300      0.057     -0.528      0.598      -0.142       0.082
+R2              -0.6882      0.029    -23.661      0.000      -0.745      -0.631
+R3               0.4315      0.065      6.651      0.000       0.304       0.559
+R4              -0.5830      0.032    -18.382      0.000      -0.645      -0.521
+TS2             -0.6077      2.943     -0.206      0.836      -6.376       5.161
+TS3              0.0780      3.782      0.021      0.984      -7.335       7.491
+TS4              0.2862      3.727      0.077      0.939      -7.018       7.590
+==============================================================================
+Omnibus:                       56.994   Durbin-Watson:                   2.952
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              155.091
+Skew:                           0.073   Prob(JB):                     2.10e-34
+Kurtosis:                       4.539   Cond. No.                     1.07e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 10 lags and with small sample correction
+[2] The condition number is large, 1.07e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
